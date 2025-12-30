@@ -1,16 +1,100 @@
-# React + Vite
+# DVSY — Design & Freedom
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern fashion brand website built with React and Tailwind CSS.
+This project focuses on clean UI, reusable components, and a premium visual experience
+that highlights independent designers and creative freedom.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Overview
 
-## React Compiler
+DVSY is a concept fashion brand website designed to deliver a minimal yet luxurious user experience.
+It demonstrates component-based React architecture combined with utility-first styling using Tailwind CSS.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Website Preview
 
-## Expanding the ESLint configuration
+<img src="./src/assets/images/screenshot.png" alt="DVSY full website preview" />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Key Features
+
+- Premium and modern UI design
+- Component-based architecture using React
+- Clean and consistent layouts with Tailwind CSS
+- Reusable and scalable UI sections
+- Well-organized project structure
+
+---
+
+## Tech Stack
+
+- React
+- Tailwind CSS
+- JavaScript (ES6+)
+- Vite
+
+---
+
+## Project Structure
+```
+src/
+├── components/
+│   ├── Nav.jsx
+│   ├── Hero.jsx
+│   ├── Services.jsx
+│   ├── Stats.jsx
+│   ├── About.jsx
+│   ├── Advantages.jsx
+│   ├── Showcase.jsx
+│   └── Showcase1.jsx
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+## Getting Started
+
+# Clone the repository
+```bash
+git clone https://github.com/your-username/dvsy-design-freedom.git
+```
+
+# Navigate to the project directory
+```bash
+cd dvsy-design-freedom
+```
+
+# Install dependencies
+```bash
+npm install
+```
+
+# Start the development server
+```bash
+npm run dev
+```
+
+---
+
+## Future Enhancements
+
+- Full mobile responsiveness
+- Improved accessibility
+- Data-driven sections using `.map()`
+- Animations and micro-interactions
+
+---
+
+## Author
+
+Built as part of my frontend development journey using React and Tailwind CSS.
+
+---
+
+## Feedback
+
+If you find this project useful or interesting, feel free to give it a star ⭐ on GitHub.
